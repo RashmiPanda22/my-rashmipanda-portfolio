@@ -2,7 +2,7 @@
  
  
  
- const footer = () => {
+ const Footer = () => {
    return (
      <div className='py-8 bg-dark-300'>
         <div className='container mx-a px-6 text-center'>
@@ -14,5 +14,5 @@
    )
  }
  
- export default footer
+ export default Footer
  
