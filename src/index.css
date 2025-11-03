@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+
+
+*{
+  font-family: 'Saira', sans-serif;
+}
+
+@theme{
+  --color-dark-100:#1a1a1a;
+  --color-dark-300:#2d2d2d;
+  --color-dark-400:#3d3d3d;
+  --color-dark-200:#1f1f1f;
+  --color-dark-purple:#8B5CF6;
+  --color-dark-pink:#EC4899;
+  --color-dark-blue:#3B82F6;
+}
+ 
+/* ... other styles ... */
+
+.typewriter {
+  /* overflow: hidden is essential to hide text not yet revealed */
+  overflow: hidden; 
+  /* The cursor style */
+  border-right: 0.15em solid #885CF6; 
+  /* Prevent text from wrapping onto a new line */
+  white-space: nowrap; 
+  /* Start with 0 width to hide text initially */
+  width: 0; 
+  /* The duration, number of steps (chars), fill mode, and iteration count for both */
+  animation: 
+    typing 3s steps(20, end) forwards, /* steps should be close to the number of characters */
+    blink-caret 0.75s step-end 4; /* Change iteration count to infinite */
+}
+
+/* Keyframes for making the text appear character by character */
+@keyframes typing {
+  /* Set final width to 100% (or fit-content) to reveal all text */
+  from { width: 0 } 
+  to { width: 22ch} 
+}
+
+/* Keyframes for the blinking cursor effect */
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: #885CF6; } /* The color of your cursor */
+}
