@@ -28,10 +28,10 @@ const Hero = () => {
           <div className='flex space-x-4'>
             <a href="#project" className='px-6 py-3 bg-purple-500
              rounded-lg font-medium hover:bg-purple-700 transition 
-             duration-300'>View Work</a>
+             duration-300 text-white'>View Work</a>
             <a href="#contact"className=' text-center  px-6 py-3
              border border-purple-500 font-medium rounded-lg 
-             hover:bg-purple/20 transition duration-300'>Contact Me</a>
+             hover:bg-purple/20 transition duration-300 text-white'>Contact Me</a>
           </div>
         </div>
 

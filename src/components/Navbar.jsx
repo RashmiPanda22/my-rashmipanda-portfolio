@@ -45,7 +45,7 @@ const Navbar = () => {
         </div>
 
         {/* Mobile menu icon */}
-        <div className="md:hidden">
+        <div className="md:hidden text-white">
           {
             showMenu
               ? <FaXmark onClick={() => setShowMenu(!showMenu)} className='text-2xl cursor-pointer' />
